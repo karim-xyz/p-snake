@@ -1,17 +1,17 @@
 # p-snake
-A simple snake game that I made with python and pygame, style inspired by pico-8 (font, palette...)
+A simple snake game that I made with python and [pygame](https://pyga.me/), style inspired by [pico-8](https://www.lexaloffle.com/pico-8.php) (font, palette...)
 
 ## setup
 - clone the repo
-```
+```bash
 git clone https://github.com/karim-xyz/p-snake
 ```
 - install dependencies
-```
+```bash
 pip3 install pygame-ce
 ```
 - run with python
-```
+```bash
 cd p-snake
 python3 main.py
 ```
