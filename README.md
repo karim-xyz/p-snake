@@ -17,7 +17,7 @@ python3 main.py
 ```
 
 ## controls
-WASD: move snake
+Arrow keys: move snake
 
 Space bar: pause game
 
