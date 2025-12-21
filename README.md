@@ -1,6 +1,8 @@
 # p-snake
 A simple snake game that I made with python and [pygame](https://pyga.me/), style inspired by [pico-8](https://www.lexaloffle.com/pico-8.php) (font, palette...)
 
+<div><img src="screenshot1.png" alt="screenshot" width="40%"><img src="screenshot2.png" alt="screenshot" width="40%" align="right"></div>
+
 ## setup
 - clone the repo
 ```bash
